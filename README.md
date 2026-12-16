@@ -42,65 +42,18 @@ Contributions welcome! Open a PR to add/update entries. Keep descriptions factua
 
 ## SaaS/Hosted Platforms
 
-
-
-- **[Zendesk Guide](https://zendesk.com)**  
-
-  Enterprise self-service knowledge base and help center software featuring AI article recommendations, multilingual localization, community forums, and content cues.
-
-
-
-- **[Intercom Help Center (Articles & Fin AI)](https://intercom.com)**  
-
-  Modern customer support knowledge base integrated with Intercom's in-app messenger and Fin AI agent to deliver instant, cited answers inside web and mobile apps.
-
-
-
-- **[Help Scout Docs & Beacon](https://helpscout.com)**  
-
-  Clean, SEO-friendly knowledge base platform paired with an embeddable support widget (`Beacon`) that surfaces contextual help articles before customers submit tickets.
-
-
-
-- **[Document360](https://document360.com)**  
-
-  AI-powered knowledge base platform built for both public customer help centers and private internal SOPs with version control, analytics, and custom branding.
-
-
-
-- **[GitBook](https://gitbook.com)**  
-
-  Collaborative documentation platform uniting Git-backed Markdown workflows with a visual block editor for product guides, public help centers, and technical docs.
-
-
-
-- **[ReadMe](https://readme.com)**  
-
-  Interactive developer hub and API documentation platform featuring live API explorers, changelogs, support guides, and personalized customer documentation.
-
-
-
-- **[Freshdesk Knowledge Base (Freshworks)](https://freshworks.com)**  
-
-  Integrated customer support portal and solution article builder enabling teams to convert resolved tickets directly into searchable help center articles.
-
-
-
-- **[Notion](https://notion.so)**  
-
-  All-in-one connected workspace widely used for internal support wikis, agent troubleshooting playbooks, and lightweight public help pages.
-
-
-
-- **[Guru](https://getguru.com)**  
-
-  AI-powered company wiki and browser extension delivering verified knowledge cards directly inside support agents' Slack, Zendesk, and CRM workflows.
-
-
-
-- **[Xero Central (Enterprise Support Hub Benchmark)](https://xero.com)**  
-
-  Integrated cloud learning, community Q&A, and contextual support hub model demonstrating unified self-service documentation, guided troubleshooting, and direct case escalation.
+| Platform | Description | Starting Pricing | Free Tier / Trial Limits |
+| :--- | :--- | :--- | :--- |
+| **[Zendesk Guide](https://zendesk.com)** | Enterprise self-service knowledge base and help center software featuring AI article recommendations, multilingual localization, community forums, and content cues. | **$19/agent/month** (Support Team, billed annually) or **$55/agent/month** (Suite Team with Help Center, billed annually) | **14-day free trial** (unlocks Suite Professional features; no forever-free plan) |
+| **[Intercom Help Center (Articles & Fin AI)](https://intercom.com)** | Modern customer support knowledge base integrated with Intercom's in-app messenger and Fin AI agent to deliver instant, cited answers inside web and mobile apps. | **$29/seat/month** (Essential, billed annually; $39 monthly) + **$0.99 per Fin AI resolution** | **14-day free trial** (no credit card required; full helpdesk & trial Fin AI allowances) |
+| **[Help Scout Docs & Beacon](https://helpscout.com)** | Clean, SEO-friendly knowledge base platform paired with an embeddable support widget (`Beacon`) that surfaces contextual help articles before customers submit tickets. | **$25/user/month** (Standard, billed annually; $30 monthly) | **Free forever plan:** up to 5 users, 1 inbox, 1 Docs site (10 articles), 25 contacts/month, 30-day reporting; **15-day free trial** on paid plans |
+| **[Document360](https://document360.com)** | AI-powered knowledge base platform built for both public customer help centers and private internal SOPs with version control, analytics, and custom branding. | **Custom quote-based pricing** (contact sales; tailored by editors, workspaces, and languages) | **14-day free trial** (via demo/sales signup flow; no forever-free plan) |
+| **[GitBook](https://gitbook.com)** | Collaborative documentation platform uniting Git-backed Markdown workflows with a visual block editor for product guides, public help centers, and technical docs. | **$65/site/month + $12/user/month** (Essential, billed annually; $79/site + $15/user monthly) | **Free forever plan:** 1 user, public docs only on `gitbook.io` subdomain, unlimited page views, 10 GitBook Agent messages/week |
+| **[ReadMe](https://readme.com)** | Interactive developer hub and API documentation platform featuring live API explorers, changelogs, support guides, and personalized customer documentation. | **$250/month** (Pro, billed annually; includes 1 project and 5 admins) | **Free forever plan (Starter):** 1 project, 1 admin, 1 published version, 7 days of metrics, custom domain & Git sync |
+| **[Freshdesk Knowledge Base (Freshworks)](https://freshworks.com)** | Integrated customer support portal and solution article builder enabling teams to convert resolved tickets directly into searchable help center articles. | **$19/agent/month** (Growth, billed annually; ~$23 monthly) | **14-day free trial** (unlocks higher-tier features; no forever-free plan) |
+| **[Notion](https://notion.so)** | All-in-one connected workspace widely used for internal support wikis, agent troubleshooting playbooks, and lightweight public help pages. | **$10/seat/month** (Plus, billed annually; $12 monthly) | **Free forever plan:** 5,000 blocks (solo) or 1,000 blocks (2+ members), 5 MB/file upload, 512 MB storage, 7-day version history, 10 guests |
+| **[Guru](https://getguru.com)** | AI-powered company wiki and browser extension delivering verified knowledge cards directly inside support agents' Slack, Zendesk, and CRM workflows. | **Custom quote-based pricing** (last public rate: **$25/seat/month** billed annually with 10-seat minimum) | **14–30 day pilot/trial** (negotiated via sales scoping call; no self-serve free plan) |
+| **[Xero Central (Enterprise Support Hub Benchmark)](https://xero.com)** | Integrated cloud learning, community Q&A, and contextual support hub model demonstrating unified self-service documentation, guided troubleshooting, and direct case escalation. | **$27/month** (Early/Starter plan, US baseline; regional pricing varies) | **30-day free trial** (full feature access, no credit card required; Early plan caps at 20 invoices & 5–10 bills/month) |
 
 
 
