@@ -50,57 +50,57 @@ The standalone **Knowledge Base software** market is valued at roughly **$2.0B�
 
 ## 🛠️ Open-Source GitHub Projects
 
-*Sorted by GitHub star count (descending).*
+*Sorted by GitHub Stars_Count (descending).*
 
-- **[AFFiNE](https://github.com/toeverything/AFFiNE)** [![GitHub stars](https://img.shields.io/github/stars/toeverything/AFFiNE?style=social&color=white)](https://github.com/toeverything/AFFiNE/stargazers)  
+- **[AFFiNE](https://github.com/toeverything/AFFiNE)** [![GitHub_Stars](https://img.shields.io/github/stars/toeverything/AFFiNE?style=social&color=white)](https://github.com/toeverything/AFFiNE/stargazers)  
   Privacy-first, local-first open-source workspace combining docs, wikis, whiteboards, and databases as a sovereign alternative to Notion and Miro.
 
-- **[AppFlowy](https://github.com/AppFlowy-IO/AppFlowy)** [![GitHub stars](https://img.shields.io/github/stars/AppFlowy-IO/AppFlowy?style=social&color=white)](https://github.com/AppFlowy-IO/AppFlowy/stargazers)  
+- **[AppFlowy](https://github.com/AppFlowy-IO/AppFlowy)** [![GitHub_Stars](https://img.shields.io/github/stars/AppFlowy-IO/AppFlowy?style=social&color=white)](https://github.com/AppFlowy-IO/AppFlowy/stargazers)  
   Open-source AI-powered workspace for internal wikis, support playbooks, and structured knowledge bases with full data ownership.
 
-- **[Docusaurus (Meta)](https://github.com/facebook/docusaurus)** [![GitHub stars](https://img.shields.io/github/stars/facebook/docusaurus?style=social&color=white)](https://github.com/facebook/docusaurus/stargazers)  
+- **[Docusaurus (Meta)](https://github.com/facebook/docusaurus)** [![GitHub_Stars](https://img.shields.io/github/stars/facebook/docusaurus?style=social&color=white)](https://github.com/facebook/docusaurus/stargazers)  
   Industry-standard open-source documentation framework built with React and MDX featuring versioning, i18n localization, and rich plugin ecosystems for public help centers.
 
-- **[Meilisearch](https://github.com/meilisearch/meilisearch)** [![GitHub stars](https://img.shields.io/github/stars/meilisearch/meilisearch?style=social&color=white)](https://github.com/meilisearch/meilisearch/stargazers)  
+- **[Meilisearch](https://github.com/meilisearch/meilisearch)** [![GitHub_Stars](https://img.shields.io/github/stars/meilisearch/meilisearch?style=social&color=white)](https://github.com/meilisearch/meilisearch/stargazers)  
   Lightning-fast, typo-tolerant open-source search engine widely used to power instant search bars inside documentation portals and customer help centers.
 
-- **[Outline](https://github.com/outline/outline)** [![GitHub stars](https://img.shields.io/github/stars/outline/outline?style=social&color=white)](https://github.com/outline/outline/stargazers)  
+- **[Outline](https://github.com/outline/outline)** [![GitHub_Stars](https://img.shields.io/github/stars/outline/outline?style=social&color=white)](https://github.com/outline/outline/stargazers)  
   Fast, collaborative open-source team knowledge base and wiki featuring real-time multiplayer editing, public/private sharing, Markdown support, and Slack/OIDC integrations.
 
-- **[Chatwoot (Help Center Portal)](https://github.com/chatwoot/chatwoot)** [![GitHub stars](https://img.shields.io/github/stars/chatwoot/chatwoot?style=social&color=white)](https://github.com/chatwoot/chatwoot/stargazers)  
+- **[Chatwoot (Help Center Portal)](https://github.com/chatwoot/chatwoot)** [![GitHub_Stars](https://img.shields.io/github/stars/chatwoot/chatwoot?style=social&color=white)](https://github.com/chatwoot/chatwoot/stargazers)  
   Open-source omnichannel customer engagement suite featuring a built-in Help Center portal, live chat, and AI-assisted ticket deflection.
 
-- **[Onyx](https://github.com/onyx-dot-app/onyx)** [![GitHub stars](https://img.shields.io/github/stars/onyx-dot-app/onyx?style=social&color=white)](https://github.com/onyx-dot-app/onyx/stargazers)  
+- **[Onyx](https://github.com/onyx-dot-app/onyx)** [![GitHub_Stars](https://img.shields.io/github/stars/onyx-dot-app/onyx?style=social&color=white)](https://github.com/onyx-dot-app/onyx/stargazers)  
   Open-source AI knowledge assistant and enterprise RAG platform connecting to Slack, Notion, Confluence, and Google Drive for instant cited answers.
 
-- **[Wiki.js](https://github.com/requarks/wiki)** [![GitHub stars](https://img.shields.io/github/stars/requarks/wiki?style=social&color=white)](https://github.com/requarks/wiki/stargazers)  
+- **[Wiki.js](https://github.com/requarks/wiki)** [![GitHub_Stars](https://img.shields.io/github/stars/requarks/wiki?style=social&color=white)](https://github.com/requarks/wiki/stargazers)  
   Modern, extensible open-source wiki engine built on Node.js supporting Markdown, Git storage synchronization, granular role permissions, and public help portals.
 
-- **[MkDocs Material](https://github.com/squidfunk/mkdocs-material)** [![GitHub stars](https://img.shields.io/github/stars/squidfunk/mkdocs-material?style=social&color=white)](https://github.com/squidfunk/mkdocs-material/stargazers)  
+- **[MkDocs Material](https://github.com/squidfunk/mkdocs-material)** [![GitHub_Stars](https://img.shields.io/github/stars/squidfunk/mkdocs-material?style=social&color=white)](https://github.com/squidfunk/mkdocs-material/stargazers)  
   Powerful, ultra-fast Python static documentation framework turning Markdown files into searchable, mobile-responsive customer support portals and technical wikis.
 
-- **[Typesense](https://github.com/typesense/typesense)** [![GitHub stars](https://img.shields.io/github/stars/typesense/typesense?style=social&color=white)](https://github.com/typesense/typesense/stargazers)  
+- **[Typesense](https://github.com/typesense/typesense)** [![GitHub_Stars](https://img.shields.io/github/stars/typesense/typesense?style=social&color=white)](https://github.com/typesense/typesense/stargazers)  
   Open-source, typo-tolerant search engine engineered for sub-50ms instant search across large knowledge bases and developer documentation sites.
 
-- **[Docmost](https://github.com/docmost/docmost)** [![GitHub stars](https://img.shields.io/github/stars/docmost/docmost?style=social&color=white)](https://github.com/docmost/docmost/stargazers)  
+- **[Docmost](https://github.com/docmost/docmost)** [![GitHub_Stars](https://img.shields.io/github/stars/docmost/docmost?style=social&color=white)](https://github.com/docmost/docmost/stargazers)  
   Self-hosted collaborative wiki and documentation platform featuring real-time multiplayer editing, nested spaces, permissions, and built-in Mermaid/Excalidraw diagramming.
 
-- **[BookStack](https://github.com/BookStackApp/BookStack)** [![GitHub stars](https://img.shields.io/github/stars/BookStackApp/BookStack?style=social&color=white)](https://github.com/BookStackApp/BookStack/stargazers)  
+- **[BookStack](https://github.com/BookStackApp/BookStack)** [![GitHub_Stars](https://img.shields.io/github/stars/BookStackApp/BookStack?style=social&color=white)](https://github.com/BookStackApp/BookStack/stargazers)  
   Simple, self-hosted documentation and knowledge base platform organizing customer guides and support handbooks into intuitive Books, Chapters, and Pages.
 
-- **[VitePress](https://github.com/vuejs/vitepress)** [![GitHub stars](https://img.shields.io/github/stars/vuejs/vitepress?style=social&color=white)](https://github.com/vuejs/vitepress/stargazers)  
+- **[VitePress](https://github.com/vuejs/vitepress)** [![GitHub_Stars](https://img.shields.io/github/stars/vuejs/vitepress?style=social&color=white)](https://github.com/vuejs/vitepress/stargazers)  
   Vite- and Vue-powered static site generator purpose-built for fast, SEO-optimized product documentation and self-service knowledge bases.
 
-- **[Fumadocs](https://github.com/fuma-nama/fumadocs)** [![GitHub stars](https://img.shields.io/github/stars/fuma-nama/fumadocs?style=social&color=white)](https://github.com/fuma-nama/fumadocs/stargazers)  
+- **[Fumadocs](https://github.com/fuma-nama/fumadocs)** [![GitHub_Stars](https://img.shields.io/github/stars/fuma-nama/fumadocs?style=social&color=white)](https://github.com/fuma-nama/fumadocs/stargazers)  
   Modern, composable React/Next.js documentation framework offering built-in full-text search, interactive API playgrounds, and clean UI components.
 
-- **[Astro Starlight](https://github.com/withastro/starlight)** [![GitHub stars](https://img.shields.io/github/stars/withastro/starlight?style=social&color=white)](https://github.com/withastro/starlight/stargazers)  
+- **[Astro Starlight](https://github.com/withastro/starlight)** [![GitHub_Stars](https://img.shields.io/github/stars/withastro/starlight?style=social&color=white)](https://github.com/withastro/starlight/stargazers)  
   Full-featured documentation theme built on Astro, delivering accessible, zero-JS-by-default help centers and technical docs.
 
-- **[Zammad](https://github.com/zammad/zammad)** [![GitHub stars](https://img.shields.io/github/stars/zammad/zammad?style=social&color=white)](https://github.com/zammad/zammad/stargazers)  
+- **[Zammad](https://github.com/zammad/zammad)** [![GitHub_Stars](https://img.shields.io/github/stars/zammad/zammad?style=social&color=white)](https://github.com/zammad/zammad/stargazers)  
   Open-source helpdesk and customer support ticketing system with an integrated, multilingual knowledge base and granular permissions.
 
-- **[FreeScout](https://github.com/freescout-helpdesk/freescout)** [![GitHub stars](https://img.shields.io/github/stars/freescout-helpdesk/freescout?style=social&color=white)](https://github.com/freescout-helpdesk/freescout/stargazers)  
+- **[FreeScout](https://github.com/freescout-helpdesk/freescout)** [![GitHub_Stars](https://img.shields.io/github/stars/freescout-helpdesk/freescout?style=social&color=white)](https://github.com/freescout-helpdesk/freescout/stargazers)  
   Lightweight, self-hosted PHP/Laravel helpdesk and shared inbox with a Knowledge Base module—a popular open-source alternative to Help Scout.
 
 **Frameworks for building custom systems**: Combine **Outline / BookStack** (collaborative internal & support wiki) or **Docusaurus / Starlight** (versioned public Help Center), **Meilisearch / Typesense** (instant typo-tolerant search), **Onyx** (AI support assistant), and **Chatwoot** (seamless escalation from docs to live chat) for a sovereign Customer Support & Knowledge Base stack.
